@@ -1,0 +1,1 @@
+the wiki sucked so i closed it
